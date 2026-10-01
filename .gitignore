@@ -1,0 +1,4 @@
+.DS_Store
+*.tmp
+# never commit raw order sheets with customer details
+**/raw-orders/
