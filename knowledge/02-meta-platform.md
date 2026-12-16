@@ -2,7 +2,7 @@
 file: 02-meta-platform
 covers: how Meta Ads works right now — mechanics, settings, policy. Changes often.
 last_full_check: 2026-10-01
-last_quick_check: 2026-10-01
+last_quick_check: 2026-12-16
 update_rule: facts here may be updated automatically with a dated source (see workflows/update-protocol.md). If a change affects a playbook rule, propose that rule change for approval.
 ---
 
@@ -106,6 +106,14 @@ Custom-audience exclusions still work. More interests were merged from Oct 2025,
 
 **MP-25 · The 20% text-in-image rule was removed in 2020.** Text-heavy images aren't rejected for that reason, but clutter still hurts results. ✅ (trade press)
 
+
+## Organic (Page posts, not ads)
+
+**MP-26 · Facebook is limiting clickable links for some non-verified professional accounts and Pages** (reported as about 2 link posts per month without a paid Meta Verified / Meta One tier). Later reports say the limit also counts links placed in comments; past the limit a link still posts but isn't clickable. 🟡 (trade press: Social Media Examiner, Feb + later 2026; Social Media Today 2026 — not confirmed on a Meta page; check the composer notice on your own Page)
+Meta's own Widely Viewed Content report shows link posts are a very small share of feed views (about 1.3% in Q1 2026, per Social Media Today).
+
+**MP-27 · Engagement bait ("comment X", "tag a friend", "like if…") is demoted in Feed, with stricter Page-level demotion for repeat use.** ✅ (Meta Newsroom, "Fighting Engagement Bait on Facebook", Dec 2017; videos with bait in the audio since Jan 2019). Supports NV-05.
+
 ## Leads to verify (single source or unconfirmed — don't use as fact)
 
 | Date seen | Lead | Source | Next step |
@@ -117,3 +125,4 @@ Custom-audience exclusions still work. More interests were merged from Oct 2025,
 | Date | Change | Source |
 |---|---|---|
 | 2026-10-01 | First full check of 16 claims | sources/PLATFORM-CHECK-2026-10.md |
+| 2026-12-16 | Quick check (organic focus); added MP-26 (Facebook link limits, 🟡) and MP-27 (engagement bait demotion, ✅). Full check is overdue (last 2026-10-01). | Social Media Examiner, Social Media Today, Meta Newsroom |
