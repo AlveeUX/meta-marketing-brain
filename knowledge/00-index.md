@@ -24,6 +24,7 @@ last_reviewed: 2026-10-01
 | 06-diagnostics | Triage, metric chain, 12 common fires | Results are bad or confusing |
 | 07-policy-and-risk | NEVER list (NV-xx), policy-safe copy (PS-xx) | Every ad, offer and plan — always check |
 | 08-benchmarks | Book number ranges and formulas | Only when the owner has no own numbers for that segment |
+| 10-organic-content | Organic posting: link limits, formats, cadence, measurement (OC-xx) | Any organic post or content series (Page, LinkedIn, personal brand) |
 | 09-copy-creative-library | Angles, hooks, openers, scripts, shot lists, objections, follow-ups | Writing ads, briefs, inbox scripts |
 
 ## The owner's experience (grows over time)
